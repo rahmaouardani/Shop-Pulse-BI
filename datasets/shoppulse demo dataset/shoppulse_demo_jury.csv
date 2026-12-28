@@ -1,0 +1,241 @@
+sale_date,product_name,category,quantity,selling_price,cost_price,stock_quantity
+2026-07-01,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-07-02,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-07-02,Insulated Sports Water Bottle,Fitness & Lifestyle,1,19.99,7.0,120
+2026-07-03,Stainless Steel Insulated Mug,Home & Office,1,24.99,9.5,110
+2026-07-04,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-07-05,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-07-05,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-07-06,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-07-08,Wireless Noise-Canceling Headphones,Electronics,2,129.99,65.0,45
+2026-07-08,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-07-09,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-07-09,Fast-Charge Phone Cable 2m,Accessories,4,12.99,3.5,200
+2026-07-09,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-07-12,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-07-12,Wireless Optical Mouse,Accessories,6,22.99,8.0,95
+2026-07-13,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-07-13,Insulated Sports Water Bottle,Fitness & Lifestyle,6,19.99,7.0,120
+2026-07-14,Smart Fitness Tracker Watch,Fitness & Lifestyle,2,79.99,38.0,35
+2026-07-14,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-07-15,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-07-15,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-07-15,Stainless Steel Insulated Mug,Home & Office,1,24.99,9.5,110
+2026-07-17,Mechanical Gaming Keyboard,Electronics,2,89.99,42.0,30
+2026-07-17,Insulated Sports Water Bottle,Fitness & Lifestyle,6,19.99,7.0,120
+2026-07-19,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-07-19,Non-Slip Yoga Mat,Fitness & Lifestyle,4,29.99,11.0,70
+2026-07-21,Fast-Charge Phone Cable 2m,Accessories,3,12.99,3.5,200
+2026-07-21,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-07-22,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-07-24,Ergonomic Mesh Office Chair,Home & Office,1,229.99,115.0,22
+2026-07-27,Wireless Optical Mouse,Accessories,4,22.99,8.0,95
+2026-07-27,Wireless Optical Mouse,Accessories,3,22.99,8.0,95
+2026-07-28,LED Desk Lamp with Dimmer,Home & Office,3,34.99,14.0,75
+2026-08-01,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-08-02,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-08-02,Adjustable Laptop Stand,Home & Office,2,39.5,16.0,50
+2026-08-02,USB-C Multiport Hub 7-in-1,Electronics,2,39.99,18.5,85
+2026-08-04,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-08-04,27-Inch 4K Monitor,Electronics,2,349.99,210.0,18
+2026-08-04,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-08-04,Non-Slip Yoga Mat,Fitness & Lifestyle,5,29.99,11.0,70
+2026-08-05,27-Inch 4K Monitor,Electronics,1,349.99,210.0,18
+2026-08-05,Stainless Steel Insulated Mug,Home & Office,4,24.99,9.5,110
+2026-08-06,Smart Fitness Tracker Watch,Fitness & Lifestyle,2,79.99,38.0,35
+2026-08-06,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-08-06,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-08-07,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-08-08,Stainless Steel Insulated Mug,Home & Office,1,24.99,9.5,110
+2026-08-09,Non-Slip Yoga Mat,Fitness & Lifestyle,4,29.99,11.0,70
+2026-08-10,Leather Laptop Sleeve 15-inch,Accessories,3,35.0,15.0,65
+2026-08-11,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-08-12,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-08-12,Stainless Steel Insulated Mug,Home & Office,4,24.99,9.5,110
+2026-08-13,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-08-13,Leather Laptop Sleeve 15-inch,Accessories,3,35.0,15.0,65
+2026-08-13,Mechanical Gaming Keyboard,Electronics,3,89.99,42.0,30
+2026-08-14,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-08-15,Smart Fitness Tracker Watch,Fitness & Lifestyle,3,79.99,38.0,35
+2026-08-16,Insulated Sports Water Bottle,Fitness & Lifestyle,5,19.99,7.0,120
+2026-08-17,Wireless Noise-Canceling Headphones,Electronics,3,129.99,65.0,45
+2026-08-17,USB-C Multiport Hub 7-in-1,Electronics,2,39.99,18.5,85
+2026-08-17,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-08-18,Stainless Steel Insulated Mug,Home & Office,3,24.99,9.5,110
+2026-08-19,27-Inch 4K Monitor,Electronics,2,349.99,210.0,18
+2026-08-19,USB-C Multiport Hub 7-in-1,Electronics,2,39.99,18.5,85
+2026-08-20,Ergonomic Mesh Office Chair,Home & Office,1,229.99,115.0,22
+2026-08-20,Portable Bluetooth Speaker,Electronics,1,54.99,24.0,60
+2026-08-20,Non-Slip Yoga Mat,Fitness & Lifestyle,2,29.99,11.0,70
+2026-08-20,Minimalist Everyday Backpack,Accessories,2,64.99,28.0,40
+2026-08-20,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-08-21,LED Desk Lamp with Dimmer,Home & Office,3,34.99,14.0,75
+2026-08-21,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-08-21,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-08-21,Insulated Sports Water Bottle,Fitness & Lifestyle,3,19.99,7.0,120
+2026-08-22,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-08-22,Wireless Optical Mouse,Accessories,4,22.99,8.0,95
+2026-08-23,Fast-Charge Phone Cable 2m,Accessories,1,12.99,3.5,200
+2026-08-23,27-Inch 4K Monitor,Electronics,1,349.99,210.0,18
+2026-08-23,Stainless Steel Insulated Mug,Home & Office,3,24.99,9.5,110
+2026-08-24,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-08-25,Leather Laptop Sleeve 15-inch,Accessories,2,35.0,15.0,65
+2026-08-28,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-08-29,Portable Bluetooth Speaker,Electronics,1,54.99,24.0,60
+2026-08-29,Stainless Steel Insulated Mug,Home & Office,2,24.99,9.5,110
+2026-08-29,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-08-29,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-08-29,Stainless Steel Insulated Mug,Home & Office,3,24.99,9.5,110
+2026-08-30,Fast-Charge Phone Cable 2m,Accessories,4,12.99,3.5,200
+2026-08-30,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-08-30,Insulated Sports Water Bottle,Fitness & Lifestyle,2,19.99,7.0,120
+2026-08-31,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-08-31,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-09-01,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-09-01,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-09-02,27-Inch 4K Monitor,Electronics,1,349.99,210.0,18
+2026-09-03,Minimalist Everyday Backpack,Accessories,2,64.99,28.0,40
+2026-09-03,USB-C Multiport Hub 7-in-1,Electronics,3,39.99,18.5,85
+2026-09-05,Insulated Sports Water Bottle,Fitness & Lifestyle,1,19.99,7.0,120
+2026-09-07,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-09-07,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-09-07,Leather Laptop Sleeve 15-inch,Accessories,2,35.0,15.0,65
+2026-09-08,Wireless Optical Mouse,Accessories,3,22.99,8.0,95
+2026-09-08,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-09-09,Wireless Noise-Canceling Headphones,Electronics,3,129.99,65.0,45
+2026-09-09,Stainless Steel Insulated Mug,Home & Office,2,24.99,9.5,110
+2026-09-10,Wireless Optical Mouse,Accessories,3,22.99,8.0,95
+2026-09-10,Stainless Steel Insulated Mug,Home & Office,2,24.99,9.5,110
+2026-09-13,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-09-13,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-09-14,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-09-19,Wireless Optical Mouse,Accessories,4,22.99,8.0,95
+2026-09-20,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-09-21,Ergonomic Mesh Office Chair,Home & Office,1,229.99,115.0,22
+2026-09-22,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-09-23,Insulated Sports Water Bottle,Fitness & Lifestyle,2,19.99,7.0,120
+2026-09-24,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-09-24,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-09-24,Stainless Steel Insulated Mug,Home & Office,2,24.99,9.5,110
+2026-09-24,USB-C Multiport Hub 7-in-1,Electronics,2,39.99,18.5,85
+2026-09-26,Wireless Optical Mouse,Accessories,2,22.99,8.0,95
+2026-09-27,Insulated Sports Water Bottle,Fitness & Lifestyle,3,19.99,7.0,120
+2026-09-28,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-09-28,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-09-30,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-10-01,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-10-03,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-10-03,Portable Bluetooth Speaker,Electronics,3,54.99,24.0,60
+2026-10-04,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-10-04,Leather Laptop Sleeve 15-inch,Accessories,2,35.0,15.0,65
+2026-10-04,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-10-05,Insulated Sports Water Bottle,Fitness & Lifestyle,1,19.99,7.0,120
+2026-10-05,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-10-06,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-10-07,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-10-09,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-10-09,Fast-Charge Phone Cable 2m,Accessories,6,12.99,3.5,200
+2026-10-09,Wireless Optical Mouse,Accessories,3,22.99,8.0,95
+2026-10-10,Insulated Sports Water Bottle,Fitness & Lifestyle,2,19.99,7.0,120
+2026-10-11,Portable Bluetooth Speaker,Electronics,1,54.99,24.0,60
+2026-10-13,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-10-13,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-10-17,Wireless Optical Mouse,Accessories,1,22.99,8.0,95
+2026-10-18,Insulated Sports Water Bottle,Fitness & Lifestyle,3,19.99,7.0,120
+2026-10-20,27-Inch 4K Monitor,Electronics,1,349.99,210.0,18
+2026-10-21,Fast-Charge Phone Cable 2m,Accessories,1,12.99,3.5,200
+2026-10-21,Portable Bluetooth Speaker,Electronics,3,54.99,24.0,60
+2026-10-21,Wireless Optical Mouse,Accessories,6,22.99,8.0,95
+2026-10-22,Leather Laptop Sleeve 15-inch,Accessories,2,35.0,15.0,65
+2026-10-23,Insulated Sports Water Bottle,Fitness & Lifestyle,3,19.99,7.0,120
+2026-10-24,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-10-24,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-10-25,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-10-25,Wireless Noise-Canceling Headphones,Electronics,2,129.99,65.0,45
+2026-10-26,Insulated Sports Water Bottle,Fitness & Lifestyle,5,19.99,7.0,120
+2026-10-28,Minimalist Everyday Backpack,Accessories,2,64.99,28.0,40
+2026-10-29,Smart Fitness Tracker Watch,Fitness & Lifestyle,2,79.99,38.0,35
+2026-10-30,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-10-30,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-10-31,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-11-01,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-11-01,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-11-02,Non-Slip Yoga Mat,Fitness & Lifestyle,4,29.99,11.0,70
+2026-11-03,Fast-Charge Phone Cable 2m,Accessories,1,12.99,3.5,200
+2026-11-04,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-11-05,Adjustable Laptop Stand,Home & Office,2,39.5,16.0,50
+2026-11-05,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-11-06,Insulated Sports Water Bottle,Fitness & Lifestyle,1,19.99,7.0,120
+2026-11-06,Non-Slip Yoga Mat,Fitness & Lifestyle,1,29.99,11.0,70
+2026-11-06,Portable Bluetooth Speaker,Electronics,3,54.99,24.0,60
+2026-11-06,Adjustable Laptop Stand,Home & Office,2,39.5,16.0,50
+2026-11-06,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-11-07,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-11-10,Leather Laptop Sleeve 15-inch,Accessories,2,35.0,15.0,65
+2026-11-11,USB-C Multiport Hub 7-in-1,Electronics,3,39.99,18.5,85
+2026-11-11,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-11-11,Portable Bluetooth Speaker,Electronics,1,54.99,24.0,60
+2026-11-13,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-11-14,Leather Laptop Sleeve 15-inch,Accessories,2,35.0,15.0,65
+2026-11-15,27-Inch 4K Monitor,Electronics,2,349.99,210.0,18
+2026-11-16,Mechanical Gaming Keyboard,Electronics,2,89.99,42.0,30
+2026-11-17,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-11-17,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-11-17,Stainless Steel Insulated Mug,Home & Office,2,24.99,9.5,110
+2026-11-19,Non-Slip Yoga Mat,Fitness & Lifestyle,2,29.99,11.0,70
+2026-11-19,Insulated Sports Water Bottle,Fitness & Lifestyle,5,19.99,7.0,120
+2026-11-20,LED Desk Lamp with Dimmer,Home & Office,1,34.99,14.0,75
+2026-11-21,Non-Slip Yoga Mat,Fitness & Lifestyle,2,29.99,11.0,70
+2026-11-21,USB-C Multiport Hub 7-in-1,Electronics,2,39.99,18.5,85
+2026-11-21,Smart Fitness Tracker Watch,Fitness & Lifestyle,1,79.99,38.0,35
+2026-11-21,Fast-Charge Phone Cable 2m,Accessories,4,12.99,3.5,200
+2026-11-22,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-11-22,Fast-Charge Phone Cable 2m,Accessories,1,12.99,3.5,200
+2026-11-23,27-Inch 4K Monitor,Electronics,1,349.99,210.0,18
+2026-11-24,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-11-24,27-Inch 4K Monitor,Electronics,2,349.99,210.0,18
+2026-11-24,Non-Slip Yoga Mat,Fitness & Lifestyle,2,29.99,11.0,70
+2026-11-25,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-11-28,27-Inch 4K Monitor,Electronics,2,349.99,210.0,18
+2026-11-29,Wireless Noise-Canceling Headphones,Electronics,2,129.99,65.0,45
+2026-11-29,27-Inch 4K Monitor,Electronics,1,349.99,210.0,18
+2026-11-29,Adjustable Laptop Stand,Home & Office,2,39.5,16.0,50
+2026-11-29,Stainless Steel Insulated Mug,Home & Office,4,24.99,9.5,110
+2026-11-30,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-12-01,Adjustable Laptop Stand,Home & Office,3,39.5,16.0,50
+2026-12-02,Insulated Sports Water Bottle,Fitness & Lifestyle,3,19.99,7.0,120
+2026-12-02,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-12-04,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-12-05,Leather Laptop Sleeve 15-inch,Accessories,1,35.0,15.0,65
+2026-12-05,Ergonomic Mesh Office Chair,Home & Office,3,229.99,115.0,22
+2026-12-07,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-12-07,Minimalist Everyday Backpack,Accessories,1,64.99,28.0,40
+2026-12-07,Insulated Sports Water Bottle,Fitness & Lifestyle,3,19.99,7.0,120
+2026-12-07,Insulated Sports Water Bottle,Fitness & Lifestyle,5,19.99,7.0,120
+2026-12-08,Stainless Steel Insulated Mug,Home & Office,1,24.99,9.5,110
+2026-12-08,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-12-10,Ergonomic Mesh Office Chair,Home & Office,2,229.99,115.0,22
+2026-12-11,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-12-11,Portable Bluetooth Speaker,Electronics,1,54.99,24.0,60
+2026-12-11,Fast-Charge Phone Cable 2m,Accessories,3,12.99,3.5,200
+2026-12-11,Wireless Noise-Canceling Headphones,Electronics,2,129.99,65.0,45
+2026-12-13,Wireless Noise-Canceling Headphones,Electronics,1,129.99,65.0,45
+2026-12-14,Stainless Steel Insulated Mug,Home & Office,1,24.99,9.5,110
+2026-12-14,Ergonomic Mesh Office Chair,Home & Office,1,229.99,115.0,22
+2026-12-14,Leather Laptop Sleeve 15-inch,Accessories,3,35.0,15.0,65
+2026-12-17,Non-Slip Yoga Mat,Fitness & Lifestyle,1,29.99,11.0,70
+2026-12-17,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-12-18,Non-Slip Yoga Mat,Fitness & Lifestyle,1,29.99,11.0,70
+2026-12-18,USB-C Multiport Hub 7-in-1,Electronics,3,39.99,18.5,85
+2026-12-19,Fast-Charge Phone Cable 2m,Accessories,2,12.99,3.5,200
+2026-12-20,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-12-21,Adjustable Laptop Stand,Home & Office,1,39.5,16.0,50
+2026-12-21,LED Desk Lamp with Dimmer,Home & Office,2,34.99,14.0,75
+2026-12-22,Insulated Sports Water Bottle,Fitness & Lifestyle,6,19.99,7.0,120
+2026-12-22,Portable Bluetooth Speaker,Electronics,2,54.99,24.0,60
+2026-12-24,USB-C Multiport Hub 7-in-1,Electronics,1,39.99,18.5,85
+2026-12-24,Mechanical Gaming Keyboard,Electronics,1,89.99,42.0,30
+2026-12-25,Stainless Steel Insulated Mug,Home & Office,5,24.99,9.5,110
+2026-12-26,Fast-Charge Phone Cable 2m,Accessories,1,12.99,3.5,200
+2026-12-27,Insulated Sports Water Bottle,Fitness & Lifestyle,2,19.99,7.0,120
+2026-12-27,LED Desk Lamp with Dimmer,Home & Office,3,34.99,14.0,75

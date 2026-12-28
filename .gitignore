@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Node / React
+node_modules/
+dist/
+.env.local
+
+# Datasets / local files (optional: remove if you want to include the demo CSV)
+train.csv
