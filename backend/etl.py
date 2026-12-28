@@ -26,6 +26,7 @@ def run_etl(
     db: Session,
     column_mapping: dict | None = None,
     replace_data: bool = False,
+    session_id: str | None = None,
 ) -> dict:
     # 0. Accept either a DataFrame or raw CSV bytes from FastAPI
     if isinstance(df, (bytes, bytearray)):
@@ -77,11 +78,9 @@ def run_etl(
     df = df.dropna(subset=["sale_date", "selling_price"])
     skipped_rows = total_rows - len(df)
 
-    # 5. Optionally wipe existing data before loading
+    # 5. Optionally wipe existing data for THIS session only before loading
     if replace_data:
-        db.query(FactSale).delete()
-        db.query(DimProduct).delete()
-        db.query(DimDate).delete()
+        db.query(FactSale).filter(FactSale.session_id == session_id).delete()
         db.commit()
 
     # 6. Cache existing dimensions for fast lookups
@@ -138,6 +137,7 @@ def run_etl(
 
         fact_records.append(
             FactSale(
+                session_id=session_id,
                 product_id=product_id,
                 date_id=date_id,
                 quantity=qty,

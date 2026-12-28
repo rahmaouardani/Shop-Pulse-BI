@@ -12,7 +12,7 @@ import {
 } from "recharts";
 import { Upload, DollarSign, TrendingUp, Package, ShoppingCart, Download } from "lucide-react";
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 
 const TARGET_FIELDS = [
   { key: "sale_date", label: "Sale Date *", required: true, hints: ["date", "order date", "sale_date", "order_date", "timestamp"] },
@@ -41,6 +41,9 @@ function guessMapping(headers) {
 }
 
 export default function App() {
+  // Fresh private session ID on every page open / refresh
+  const [sessionId] = useState(() => crypto.randomUUID());
+
   const [kpis, setKpis] = useState(null);
   const [salesOverTime, setSalesOverTime] = useState([]);
   const [topProducts, setTopProducts] = useState([]);
@@ -54,10 +57,11 @@ export default function App() {
 
   const fetchDashboard = async () => {
     try {
+      const headers = { "X-Session-ID": sessionId };
       const [kpiRes, salesRes, prodRes] = await Promise.all([
-        fetch(`${API_BASE}/api/kpis`),
-        fetch(`${API_BASE}/api/sales-over-time`),
-        fetch(`${API_BASE}/api/top-products`),
+        fetch(`${API_BASE}/api/kpis`, { headers }),
+        fetch(`${API_BASE}/api/sales-over-time`, { headers }),
+        fetch(`${API_BASE}/api/top-products`, { headers }),
       ]);
       setKpis(await kpiRes.json());
       setSalesOverTime(await salesRes.json());
@@ -120,6 +124,7 @@ export default function App() {
     try {
       const res = await fetch(`${API_BASE}/api/upload`, {
         method: "POST",
+        headers: { "X-Session-ID": sessionId },
         body: formData,
       });
       const data = await res.json();

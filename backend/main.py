@@ -1,5 +1,5 @@
 import json
-from fastapi import FastAPI, UploadFile, File, Form, Depends, HTTPException
+from fastapi import FastAPI, UploadFile, File, Form, Depends, HTTPException, Header
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse
 from sqlalchemy.orm import Session
@@ -44,6 +44,7 @@ async def upload_csv(
     file: UploadFile = File(...),
     column_mapping: str | None = Form(None),
     replace_data: bool = Form(False),
+    x_session_id: str = Header(...),
     db: Session = Depends(get_db),
 ):
     if not file.filename.lower().endswith(".csv"):
@@ -58,7 +59,7 @@ async def upload_csv(
 
     contents = await file.read()
     try:
-        result = run_etl(contents, db, mapping_dict, replace_data)
+        result = run_etl(contents, db, mapping_dict, replace_data, session_id=x_session_id)
         return {"status": "success", **result}
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
@@ -67,13 +68,20 @@ async def upload_csv(
 
 
 @app.get("/api/kpis")
-def get_kpis(db: Session = Depends(get_db)):
-    totals = db.query(
-        func.coalesce(func.sum(FactSale.total_revenue), 0).label("revenue"),
-        func.coalesce(func.sum(FactSale.total_profit), 0).label("profit"),
-        func.coalesce(func.sum(FactSale.quantity), 0).label("units_sold"),
-        func.count(FactSale.sale_id).label("transactions"),
-    ).first()
+def get_kpis(
+    x_session_id: str = Header(...),
+    db: Session = Depends(get_db),
+):
+    totals = (
+        db.query(
+            func.coalesce(func.sum(FactSale.total_revenue), 0).label("revenue"),
+            func.coalesce(func.sum(FactSale.total_profit), 0).label("profit"),
+            func.coalesce(func.sum(FactSale.quantity), 0).label("units_sold"),
+            func.count(FactSale.sale_id).label("transactions"),
+        )
+        .filter(FactSale.session_id == x_session_id)
+        .first()
+    )
 
     revenue = float(totals.revenue)
     profit = float(totals.profit)
@@ -89,7 +97,10 @@ def get_kpis(db: Session = Depends(get_db)):
 
 
 @app.get("/api/sales-over-time")
-def get_sales_over_time(db: Session = Depends(get_db)):
+def get_sales_over_time(
+    x_session_id: str = Header(...),
+    db: Session = Depends(get_db),
+):
     rows = (
         db.query(
             DimDate.full_date,
@@ -97,6 +108,7 @@ def get_sales_over_time(db: Session = Depends(get_db)):
             func.sum(FactSale.total_profit).label("profit"),
         )
         .join(FactSale, FactSale.date_id == DimDate.date_id)
+        .filter(FactSale.session_id == x_session_id)
         .group_by(DimDate.full_date)
         .order_by(DimDate.full_date)
         .all()
@@ -112,7 +124,11 @@ def get_sales_over_time(db: Session = Depends(get_db)):
 
 
 @app.get("/api/top-products")
-def get_top_products(limit: int = 10, db: Session = Depends(get_db)):
+def get_top_products(
+    limit: int = 10,
+    x_session_id: str = Header(...),
+    db: Session = Depends(get_db),
+):
     rows = (
         db.query(
             DimProduct.product_name,
@@ -122,6 +138,7 @@ def get_top_products(limit: int = 10, db: Session = Depends(get_db)):
             func.sum(FactSale.total_profit).label("profit"),
         )
         .join(FactSale, FactSale.product_id == DimProduct.product_id)
+        .filter(FactSale.session_id == x_session_id)
         .group_by(DimProduct.product_name, DimProduct.category)
         .order_by(func.sum(FactSale.total_revenue).desc())
         .limit(limit)

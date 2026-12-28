@@ -28,6 +28,7 @@ class FactSale(Base):
     __tablename__ = "fact_sales"
 
     sale_id = Column(Integer, primary_key=True, index=True)
+    session_id = Column(String, index=True, nullable=True)
     product_id = Column(Integer, ForeignKey("dim_products.product_id", ondelete="CASCADE"), nullable=False)
     date_id = Column(Integer, ForeignKey("dim_dates.date_id", ondelete="CASCADE"), nullable=False)
     quantity = Column(Integer, nullable=False)
